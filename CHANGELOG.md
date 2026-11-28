@@ -203,6 +203,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`770946e`](https://github.com/stdlib-js/stdlib/commit/770946ef6d4e54321b1b5fa40b3c253e3949b85c) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch` [(#16961)](https://github.com/stdlib-js/stdlib/pull/16961) _(by Tanu Saini)_
 -   [`3a9b137`](https://github.com/stdlib-js/stdlib/commit/3a9b13710e4993d12c6ba586fcfab960d2fdc8df) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-by` [(#16963)](https://github.com/stdlib-js/stdlib/pull/16963) _(by Tanu Saini)_
 -   [`ddd5084`](https://github.com/stdlib-js/stdlib/commit/ddd50846fc15fb45e2023a71d5fc4b0c40df9d60) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-by-factory` [(#16964)](https://github.com/stdlib-js/stdlib/pull/16964) _(by Tanu Saini)_
 -   [`2fed713`](https://github.com/stdlib-js/stdlib/commit/2fed713a78e525fc5af8c335a93a63e52860ad60) - **docs:** update related packages sections [(#16912)](https://github.com/stdlib-js/stdlib/pull/16912) _(by stdlib-bot)_
