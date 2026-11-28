@@ -203,6 +203,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`0e4e7bd`](https://github.com/stdlib-js/stdlib/commit/0e4e7bd53071a057ecfa46a35ee658e6f9c91414) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-factory` [(#16962)](https://github.com/stdlib-js/stdlib/pull/16962) _(by Tanu Saini)_
 -   [`770946e`](https://github.com/stdlib-js/stdlib/commit/770946ef6d4e54321b1b5fa40b3c253e3949b85c) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch` [(#16961)](https://github.com/stdlib-js/stdlib/pull/16961) _(by Tanu Saini)_
 -   [`3a9b137`](https://github.com/stdlib-js/stdlib/commit/3a9b13710e4993d12c6ba586fcfab960d2fdc8df) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-by` [(#16963)](https://github.com/stdlib-js/stdlib/pull/16963) _(by Tanu Saini)_
 -   [`ddd5084`](https://github.com/stdlib-js/stdlib/commit/ddd50846fc15fb45e2023a71d5fc4b0c40df9d60) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-by-factory` [(#16964)](https://github.com/stdlib-js/stdlib/pull/16964) _(by Tanu Saini)_
