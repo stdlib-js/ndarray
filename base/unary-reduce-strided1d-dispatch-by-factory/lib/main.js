@@ -70,10 +70,7 @@ var UnaryStrided1dDispatchBy = require( './../../../base/unary-reduce-strided1d-
 * }
 *
 * var y = maxBy( x, clbk );
-* // returns <ndarray>
-*
-* var v = y.get();
-* // returns 4.0
+* // returns <ndarray>[ 4.0 ]
 *
 * @example
 * var base = require( '@stdlib/stats/base/ndarray/max-by' );
@@ -103,10 +100,7 @@ var UnaryStrided1dDispatchBy = require( './../../../base/unary-reduce-strided1d-
 * }
 *
 * var out = maxBy.assign( x, y, clbk );
-* // returns <ndarray>
-*
-* var v = out.get();
-* // returns 4.0
+* // returns <ndarray>[ 4.0 ]
 *
 * var bool = ( out === y );
 * // returns true
