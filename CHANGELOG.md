@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
@@ -203,6 +203,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`91d4140`](https://github.com/stdlib-js/stdlib/commit/91d41400d1788ce88066b54dbf3f3f28b91953f4) - **docs:** update examples [(#16970)](https://github.com/stdlib-js/stdlib/pull/16970) _(by stdlib-bot)_
 -   [`307a541`](https://github.com/stdlib-js/stdlib/commit/307a54178d580d14a71c512b940f8009702a970a) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/rot90` [(#16947)](https://github.com/stdlib-js/stdlib/pull/16947) _(by Anshu Raj Bisoyi)_
 -   [`8350d2c`](https://github.com/stdlib-js/stdlib/commit/8350d2c677a821a6ddc59613f8cc48f003852f20) - **docs:** improve doctests for ndarray instances in `ndarray/base/from-scalar-like` [(#16960)](https://github.com/stdlib-js/stdlib/pull/16960) _(by Tanu Saini)_
 -   [`0e4e7bd`](https://github.com/stdlib-js/stdlib/commit/0e4e7bd53071a057ecfa46a35ee658e6f9c91414) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-reduce-strided1d-dispatch-factory` [(#16962)](https://github.com/stdlib-js/stdlib/pull/16962) _(by Tanu Saini)_
