@@ -203,6 +203,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`68f25e1`](https://github.com/stdlib-js/stdlib/commit/68f25e10ba33863bc5970525af9001b387d8e63c) - **docs:** update related packages sections [(#17024)](https://github.com/stdlib-js/stdlib/pull/17024) _(by stdlib-bot)_
 -   [`e4ac014`](https://github.com/stdlib-js/stdlib/commit/e4ac014044261f1693dc5e68aecb9eb7a2c22834) - **docs:** improve doctests for ndarray instances in `ndarray/base/copy` [(#17043)](https://github.com/stdlib-js/stdlib/pull/17043) _(by UJJWAL RAJ)_
 -   [`91d4140`](https://github.com/stdlib-js/stdlib/commit/91d41400d1788ce88066b54dbf3f3f28b91953f4) - **docs:** update examples [(#16970)](https://github.com/stdlib-js/stdlib/pull/16970) _(by stdlib-bot)_
 -   [`307a541`](https://github.com/stdlib-js/stdlib/commit/307a54178d580d14a71c512b940f8009702a970a) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/rot90` [(#16947)](https://github.com/stdlib-js/stdlib/pull/16947) _(by Anshu Raj Bisoyi)_
