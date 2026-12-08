@@ -203,6 +203,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`b2c57cc`](https://github.com/stdlib-js/stdlib/commit/b2c57ccf2c715eb0d1711b4240e38e03957fb2c4) - **docs:** add missing comments [(#17244)](https://github.com/stdlib-js/stdlib/pull/17244) _(by Philipp Burckhardt)_
 -   [`506212f`](https://github.com/stdlib-js/stdlib/commit/506212f87f084bc2f135e2a68dbb73ed522b2ba4) - **docs:** update examples [(#17064)](https://github.com/stdlib-js/stdlib/pull/17064) _(by stdlib-bot)_
 -   [`a54e235`](https://github.com/stdlib-js/stdlib/commit/a54e235ba9ae65129863ba555b93f44aad2fc5d1) - **docs:** update related packages sections [(#17098)](https://github.com/stdlib-js/stdlib/pull/17098) _(by stdlib-bot)_
 -   [`68f25e1`](https://github.com/stdlib-js/stdlib/commit/68f25e10ba33863bc5970525af9001b387d8e63c) - **docs:** update related packages sections [(#17024)](https://github.com/stdlib-js/stdlib/pull/17024) _(by stdlib-bot)_
