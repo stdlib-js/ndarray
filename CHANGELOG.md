@@ -204,6 +204,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`5d8a12a`](https://github.com/stdlib-js/stdlib/commit/5d8a12a6d67bd8633e212754eadacabb4bdd7904) - **refactor:** replace `Object` with `Record<string, unknown>` [(#12631)](https://github.com/stdlib-js/stdlib/pull/12631) _(by Philipp Burckhardt)_
 -   [`0cb5f65`](https://github.com/stdlib-js/stdlib/commit/0cb5f6598f25a6652972198e0483b1a2626ba3e0) - **fix:** constrain output dtype against the output element type [(#12630)](https://github.com/stdlib-js/stdlib/pull/12630) _(by Philipp Burckhardt)_
 -   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
 -   [`a662fdb`](https://github.com/stdlib-js/stdlib/commit/a662fdb4749930cb56502414a391bb6ee3c85b8d) - **docs:** update related packages sections [(#17284)](https://github.com/stdlib-js/stdlib/pull/17284) _(by stdlib-bot)_
