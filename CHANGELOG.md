@@ -204,6 +204,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`81d1714`](https://github.com/stdlib-js/stdlib/commit/81d1714c12b92530e74846de77593325ca2d11a9) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/any` [(#17301)](https://github.com/stdlib-js/stdlib/pull/17301) _(by Philipp Burckhardt)_
 -   [`e470bdc`](https://github.com/stdlib-js/stdlib/commit/e470bdcffab52fa1ee5e6222036306180214297e) - **docs:** improve doctests for ndarray instances in `ndarray/reverse-dimension` [(#17230)](https://github.com/stdlib-js/stdlib/pull/17230) _(by Subhankar satpathy)_
 -   [`e244acb`](https://github.com/stdlib-js/stdlib/commit/e244acbbe298b55c803ea45318d2e4095e417989) - **docs:** improve doctests for ndarray instances in `ndarray/includes` [(#17247)](https://github.com/stdlib-js/stdlib/pull/17247) _(by naman goyal)_
 -   [`5d8a12a`](https://github.com/stdlib-js/stdlib/commit/5d8a12a6d67bd8633e212754eadacabb4bdd7904) - **refactor:** replace `Object` with `Record<string, unknown>` [(#12631)](https://github.com/stdlib-js/stdlib/pull/12631) _(by Philipp Burckhardt)_
