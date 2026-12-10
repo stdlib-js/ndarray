@@ -204,6 +204,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`e470bdc`](https://github.com/stdlib-js/stdlib/commit/e470bdcffab52fa1ee5e6222036306180214297e) - **docs:** improve doctests for ndarray instances in `ndarray/reverse-dimension` [(#17230)](https://github.com/stdlib-js/stdlib/pull/17230) _(by Subhankar satpathy)_
 -   [`e244acb`](https://github.com/stdlib-js/stdlib/commit/e244acbbe298b55c803ea45318d2e4095e417989) - **docs:** improve doctests for ndarray instances in `ndarray/includes` [(#17247)](https://github.com/stdlib-js/stdlib/pull/17247) _(by naman goyal)_
 -   [`5d8a12a`](https://github.com/stdlib-js/stdlib/commit/5d8a12a6d67bd8633e212754eadacabb4bdd7904) - **refactor:** replace `Object` with `Record<string, unknown>` [(#12631)](https://github.com/stdlib-js/stdlib/pull/12631) _(by Philipp Burckhardt)_
 -   [`0cb5f65`](https://github.com/stdlib-js/stdlib/commit/0cb5f6598f25a6652972198e0483b1a2626ba3e0) - **fix:** constrain output dtype against the output element type [(#12630)](https://github.com/stdlib-js/stdlib/pull/12630) _(by Philipp Burckhardt)_
@@ -588,7 +589,7 @@ A total of 8 issues were closed in this release:
 
 ### Contributors
 
-A total of 26 people contributed to this release. Thank you to the following contributors:
+A total of 27 people contributed to this release. Thank you to the following contributors:
 
 -   Abhist
 -   Aditya Kumar
@@ -606,6 +607,7 @@ A total of 26 people contributed to this release. Thank you to the following con
 -   Philipp Burckhardt
 -   Prashant Kumar Yadav
 -   Samarth Kolarkar
+-   Subhankar satpathy
 -   Tanu Saini
 -   UJJWAL RAJ
 -   Ujjwal Verma
