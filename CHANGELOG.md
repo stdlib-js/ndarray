@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -203,6 +203,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`a662fdb`](https://github.com/stdlib-js/stdlib/commit/a662fdb4749930cb56502414a391bb6ee3c85b8d) - **docs:** update related packages sections [(#17284)](https://github.com/stdlib-js/stdlib/pull/17284) _(by stdlib-bot)_
 -   [`cfffd20`](https://github.com/stdlib-js/stdlib/commit/cfffd20e4d31023fa16d835bef7bb00ad7693c41) - **docs:** update related packages sections [(#17264)](https://github.com/stdlib-js/stdlib/pull/17264) _(by stdlib-bot)_
 -   [`b2c57cc`](https://github.com/stdlib-js/stdlib/commit/b2c57ccf2c715eb0d1711b4240e38e03957fb2c4) - **docs:** add missing comments [(#17244)](https://github.com/stdlib-js/stdlib/pull/17244) _(by Philipp Burckhardt)_
 -   [`506212f`](https://github.com/stdlib-js/stdlib/commit/506212f87f084bc2f135e2a68dbb73ed522b2ba4) - **docs:** update examples [(#17064)](https://github.com/stdlib-js/stdlib/pull/17064) _(by stdlib-bot)_
