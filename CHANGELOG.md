@@ -161,6 +161,7 @@
 
 ### Bug Fixes
 
+-   [`0cb5f65`](https://github.com/stdlib-js/stdlib/commit/0cb5f6598f25a6652972198e0483b1a2626ba3e0) - constrain output dtype against the output element type [(#12630)](https://github.com/stdlib-js/stdlib/pull/12630)
 -   [`0319376`](https://github.com/stdlib-js/stdlib/commit/03193764064c422b0ace35f3f089fd49c1aec152) - avoid object mutation [(#16605)](https://github.com/stdlib-js/stdlib/pull/16605)
 -   [`2ab87b3`](https://github.com/stdlib-js/stdlib/commit/2ab87b34f5d8e2877f1840846e6912d261ca234b) - ensure correct type signatures and clarify calling conventions
 -   [`a008980`](https://github.com/stdlib-js/stdlib/commit/a0089803c3f7275dcb16153e7ef53f0f2ab277c7) - ensure support for zero-dimensional ndarrays
@@ -203,6 +204,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`0cb5f65`](https://github.com/stdlib-js/stdlib/commit/0cb5f6598f25a6652972198e0483b1a2626ba3e0) - **fix:** constrain output dtype against the output element type [(#12630)](https://github.com/stdlib-js/stdlib/pull/12630) _(by Philipp Burckhardt)_
 -   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
 -   [`a662fdb`](https://github.com/stdlib-js/stdlib/commit/a662fdb4749930cb56502414a391bb6ee3c85b8d) - **docs:** update related packages sections [(#17284)](https://github.com/stdlib-js/stdlib/pull/17284) _(by stdlib-bot)_
 -   [`cfffd20`](https://github.com/stdlib-js/stdlib/commit/cfffd20e4d31023fa16d835bef7bb00ad7693c41) - **docs:** update related packages sections [(#17264)](https://github.com/stdlib-js/stdlib/pull/17264) _(by stdlib-bot)_
