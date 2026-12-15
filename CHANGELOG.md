@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-14)
+## Unreleased (2026-12-15)
 
 <section class="features">
 
@@ -204,6 +204,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`bc2d4d4`](https://github.com/stdlib-js/stdlib/commit/bc2d4d436e9bed93375f99bbdb6192e09e30b811) - **docs:** improve doctests for ndarray instances in `ndarray/slice-dimension-from` [(#17435)](https://github.com/stdlib-js/stdlib/pull/17435) _(by Deepak Meena)_
 -   [`78f1b27`](https://github.com/stdlib-js/stdlib/commit/78f1b277edb778d36474efa5153069a7155f220a) - **docs:** update related packages sections [(#17456)](https://github.com/stdlib-js/stdlib/pull/17456) _(by stdlib-bot)_
 -   [`5bdfb30`](https://github.com/stdlib-js/stdlib/commit/5bdfb3049af4f69103f3b576cbb9e8572d5616de) - **docs:** update examples [(#17331)](https://github.com/stdlib-js/stdlib/pull/17331) _(by stdlib-bot)_
 -   [`64ddf8e`](https://github.com/stdlib-js/stdlib/commit/64ddf8ee6ff0d5f5c60bfa9ba23151df29c45fc5) - **docs:** improve doctests for ndarray instances in `ndarray/slice-dimension` [(#17307)](https://github.com/stdlib-js/stdlib/pull/17307) _(by Subhankar satpathy)_
@@ -594,7 +595,7 @@ A total of 8 issues were closed in this release:
 
 ### Contributors
 
-A total of 27 people contributed to this release. Thank you to the following contributors:
+A total of 28 people contributed to this release. Thank you to the following contributors:
 
 -   Abhist
 -   Aditya Kumar
@@ -603,6 +604,7 @@ A total of 27 people contributed to this release. Thank you to the following con
 -   Aryan Sharma
 -   Ashutosh Choubey
 -   Athan Reines
+-   Deepak Meena
 -   Georgefifth
 -   JoyBoy
 -   Kartik
