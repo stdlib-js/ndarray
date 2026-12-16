@@ -204,6 +204,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`2b4ba0b`](https://github.com/stdlib-js/stdlib/commit/2b4ba0baa5c524bff8de7d3836a8d13e4bc72c3c) - **docs:** update related packages sections [(#17553)](https://github.com/stdlib-js/stdlib/pull/17553) _(by stdlib-bot)_
 -   [`7e0f23a`](https://github.com/stdlib-js/stdlib/commit/7e0f23ab42915170826df3f44123f11ea5fbd50d) - **docs:** update examples [(#17556)](https://github.com/stdlib-js/stdlib/pull/17556) _(by stdlib-bot)_
 -   [`bc2d4d4`](https://github.com/stdlib-js/stdlib/commit/bc2d4d436e9bed93375f99bbdb6192e09e30b811) - **docs:** improve doctests for ndarray instances in `ndarray/slice-dimension-from` [(#17435)](https://github.com/stdlib-js/stdlib/pull/17435) _(by Deepak Meena)_
 -   [`78f1b27`](https://github.com/stdlib-js/stdlib/commit/78f1b277edb778d36474efa5153069a7155f220a) - **docs:** update related packages sections [(#17456)](https://github.com/stdlib-js/stdlib/pull/17456) _(by stdlib-bot)_
