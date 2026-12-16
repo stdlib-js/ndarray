@@ -204,6 +204,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`8d635a6`](https://github.com/stdlib-js/stdlib/commit/8d635a6925cddcfcba3f4142d29b0ce8b70d63ca) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/any-by` [(#17535)](https://github.com/stdlib-js/stdlib/pull/17535) _(by Philipp Burckhardt)_
 -   [`2b4ba0b`](https://github.com/stdlib-js/stdlib/commit/2b4ba0baa5c524bff8de7d3836a8d13e4bc72c3c) - **docs:** update related packages sections [(#17553)](https://github.com/stdlib-js/stdlib/pull/17553) _(by stdlib-bot)_
 -   [`7e0f23a`](https://github.com/stdlib-js/stdlib/commit/7e0f23ab42915170826df3f44123f11ea5fbd50d) - **docs:** update examples [(#17556)](https://github.com/stdlib-js/stdlib/pull/17556) _(by stdlib-bot)_
 -   [`bc2d4d4`](https://github.com/stdlib-js/stdlib/commit/bc2d4d436e9bed93375f99bbdb6192e09e30b811) - **docs:** improve doctests for ndarray instances in `ndarray/slice-dimension-from` [(#17435)](https://github.com/stdlib-js/stdlib/pull/17435) _(by Deepak Meena)_
