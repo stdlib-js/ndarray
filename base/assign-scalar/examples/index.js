@@ -18,14 +18,12 @@
 
 'use strict';
 
-var scalar2ndarray = require( './../../../from-scalar' );
+var GenericTensor0D = require( './../../../tensor0d/generic' );
 var filledarray = require( '@stdlib/array/filled' );
 var ndarray2array = require( './../../../base/to-array' );
 var assignScalar = require( './../lib' );
 
-var x = scalar2ndarray( 10.0, {
-	'dtype': 'generic'
-});
+var x = new GenericTensor0D( 10.0 );
 console.log( x.data );
 
 var y = {
