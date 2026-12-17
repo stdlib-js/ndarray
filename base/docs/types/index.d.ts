@@ -409,13 +409,11 @@ interface Namespace {
 	*
 	* @example
 	* var Float64Array = require( '@stdlib/array/float64' );
-	* var scalar2ndarray = require( './../../../from-scalar' );
+	* var Float64Tensor0D = require( './../../../tensor0d/float64' );
 	* var ndarray = require( './../../../ctor' );
 	*
 	* // Create a zero-dimensional ndarray containing the scalar value:
-	* var x = scalar2ndarray( 5.0, {
-	*     'dtype': 'float64'
-	* });
+	* var x = new Float64Tensor0D( 5.0 );
 	*
 	* // Create a data buffer:
 	* var ybuf = new Float64Array( 4 );
