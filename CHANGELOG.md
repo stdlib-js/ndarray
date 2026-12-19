@@ -205,6 +205,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`24c5bb2`](https://github.com/stdlib-js/stdlib/commit/24c5bb2678f832c3bc6b1d45910b74e184d62be5) - **docs:** update related packages sections [(#17652)](https://github.com/stdlib-js/stdlib/pull/17652) _(by stdlib-bot)_
 -   [`9e2243e`](https://github.com/stdlib-js/stdlib/commit/9e2243eff3e0907c53fe7fe18be56e1f31022b79) - **fix:** handle boolean ndarrays in `ndarray/base/includes` [(#17619)](https://github.com/stdlib-js/stdlib/pull/17619) _(by Madhav Sai)_
 -   [`5e1efc8`](https://github.com/stdlib-js/stdlib/commit/5e1efc8909220db45d598e1339821bca5be79940) - **docs:** update example [(#17625)](https://github.com/stdlib-js/stdlib/pull/17625) _(by stdlib-bot)_
 -   [`ad781e2`](https://github.com/stdlib-js/stdlib/commit/ad781e204e89ad26f48d69cd8c6229caef178dc3) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/binary` [(#17564)](https://github.com/stdlib-js/stdlib/pull/17564) _(by Philipp Burckhardt)_
