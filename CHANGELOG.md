@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -161,6 +161,7 @@
 
 ### Bug Fixes
 
+-   [`9e2243e`](https://github.com/stdlib-js/stdlib/commit/9e2243eff3e0907c53fe7fe18be56e1f31022b79) - handle boolean ndarrays in `ndarray/base/includes` [(#17619)](https://github.com/stdlib-js/stdlib/pull/17619)
 -   [`0cb5f65`](https://github.com/stdlib-js/stdlib/commit/0cb5f6598f25a6652972198e0483b1a2626ba3e0) - constrain output dtype against the output element type [(#12630)](https://github.com/stdlib-js/stdlib/pull/12630)
 -   [`0319376`](https://github.com/stdlib-js/stdlib/commit/03193764064c422b0ace35f3f089fd49c1aec152) - avoid object mutation [(#16605)](https://github.com/stdlib-js/stdlib/pull/16605)
 -   [`2ab87b3`](https://github.com/stdlib-js/stdlib/commit/2ab87b34f5d8e2877f1840846e6912d261ca234b) - ensure correct type signatures and clarify calling conventions
@@ -190,9 +191,9 @@
 
 ### Closed Issues
 
-A total of 8 issues were closed in this release:
+A total of 9 issues were closed in this release:
 
-[#13237](https://github.com/stdlib-js/stdlib/issues/13237), [#13963](https://github.com/stdlib-js/stdlib/issues/13963), [#14574](https://github.com/stdlib-js/stdlib/issues/14574), [#14959](https://github.com/stdlib-js/stdlib/issues/14959), [#14963](https://github.com/stdlib-js/stdlib/issues/14963), [#16308](https://github.com/stdlib-js/stdlib/issues/16308), [#16454](https://github.com/stdlib-js/stdlib/issues/16454), [#16796](https://github.com/stdlib-js/stdlib/issues/16796)
+[#13237](https://github.com/stdlib-js/stdlib/issues/13237), [#13963](https://github.com/stdlib-js/stdlib/issues/13963), [#14574](https://github.com/stdlib-js/stdlib/issues/14574), [#14959](https://github.com/stdlib-js/stdlib/issues/14959), [#14963](https://github.com/stdlib-js/stdlib/issues/14963), [#16308](https://github.com/stdlib-js/stdlib/issues/16308), [#16454](https://github.com/stdlib-js/stdlib/issues/16454), [#16796](https://github.com/stdlib-js/stdlib/issues/16796), [#17616](https://github.com/stdlib-js/stdlib/issues/17616)
 
 </section>
 
@@ -204,6 +205,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`9e2243e`](https://github.com/stdlib-js/stdlib/commit/9e2243eff3e0907c53fe7fe18be56e1f31022b79) - **fix:** handle boolean ndarrays in `ndarray/base/includes` [(#17619)](https://github.com/stdlib-js/stdlib/pull/17619) _(by Madhav Sai)_
 -   [`5e1efc8`](https://github.com/stdlib-js/stdlib/commit/5e1efc8909220db45d598e1339821bca5be79940) - **docs:** update example [(#17625)](https://github.com/stdlib-js/stdlib/pull/17625) _(by stdlib-bot)_
 -   [`ad781e2`](https://github.com/stdlib-js/stdlib/commit/ad781e204e89ad26f48d69cd8c6229caef178dc3) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/binary` [(#17564)](https://github.com/stdlib-js/stdlib/pull/17564) _(by Philipp Burckhardt)_
 -   [`55218a4`](https://github.com/stdlib-js/stdlib/commit/55218a42bdf38584dca33205e0bcefc60f992b30) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/atleast3d` [(#17563)](https://github.com/stdlib-js/stdlib/pull/17563) _(by Philipp Burckhardt)_
@@ -604,7 +606,7 @@ A total of 8 issues were closed in this release:
 
 ### Contributors
 
-A total of 28 people contributed to this release. Thank you to the following contributors:
+A total of 29 people contributed to this release. Thank you to the following contributors:
 
 -   Abhist
 -   Aditya Kumar
@@ -618,6 +620,7 @@ A total of 28 people contributed to this release. Thank you to the following con
 -   JoyBoy
 -   Kartik
 -   Kaustubh Patange
+-   Madhav Sai
 -   Muhammad Haris
 -   Mustansir-06
 -   Philipp Burckhardt
