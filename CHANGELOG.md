@@ -161,6 +161,7 @@
 
 ### Bug Fixes
 
+-   [`0153054`](https://github.com/stdlib-js/stdlib/commit/0153054dcc623cec0d88e6086e92f99ccbfbd2d9) - use correct loop bounds in 4d kernels [(#17730)](https://github.com/stdlib-js/stdlib/pull/17730)
 -   [`e34df36`](https://github.com/stdlib-js/stdlib/commit/e34df36ed3c94c53e1bb5ca195d4e56a4f3e957d) - ensure correct stride delta calculation for column-major 2d arrays [(#17724)](https://github.com/stdlib-js/stdlib/pull/17724)
 -   [`9e2243e`](https://github.com/stdlib-js/stdlib/commit/9e2243eff3e0907c53fe7fe18be56e1f31022b79) - handle boolean ndarrays in `ndarray/base/includes` [(#17619)](https://github.com/stdlib-js/stdlib/pull/17619)
 -   [`0cb5f65`](https://github.com/stdlib-js/stdlib/commit/0cb5f6598f25a6652972198e0483b1a2626ba3e0) - constrain output dtype against the output element type [(#12630)](https://github.com/stdlib-js/stdlib/pull/12630)
@@ -192,9 +193,9 @@
 
 ### Closed Issues
 
-A total of 10 issues were closed in this release:
+A total of 11 issues were closed in this release:
 
-[#13237](https://github.com/stdlib-js/stdlib/issues/13237), [#13963](https://github.com/stdlib-js/stdlib/issues/13963), [#14574](https://github.com/stdlib-js/stdlib/issues/14574), [#14959](https://github.com/stdlib-js/stdlib/issues/14959), [#14963](https://github.com/stdlib-js/stdlib/issues/14963), [#16308](https://github.com/stdlib-js/stdlib/issues/16308), [#16454](https://github.com/stdlib-js/stdlib/issues/16454), [#16796](https://github.com/stdlib-js/stdlib/issues/16796), [#17616](https://github.com/stdlib-js/stdlib/issues/17616), [#17719](https://github.com/stdlib-js/stdlib/issues/17719)
+[#13237](https://github.com/stdlib-js/stdlib/issues/13237), [#13963](https://github.com/stdlib-js/stdlib/issues/13963), [#14574](https://github.com/stdlib-js/stdlib/issues/14574), [#14959](https://github.com/stdlib-js/stdlib/issues/14959), [#14963](https://github.com/stdlib-js/stdlib/issues/14963), [#16308](https://github.com/stdlib-js/stdlib/issues/16308), [#16454](https://github.com/stdlib-js/stdlib/issues/16454), [#16796](https://github.com/stdlib-js/stdlib/issues/16796), [#17616](https://github.com/stdlib-js/stdlib/issues/17616), [#17719](https://github.com/stdlib-js/stdlib/issues/17719), [#17729](https://github.com/stdlib-js/stdlib/issues/17729)
 
 </section>
 
@@ -206,6 +207,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`0153054`](https://github.com/stdlib-js/stdlib/commit/0153054dcc623cec0d88e6086e92f99ccbfbd2d9) - **fix:** use correct loop bounds in 4d kernels [(#17730)](https://github.com/stdlib-js/stdlib/pull/17730) _(by Madhav Sai)_
 -   [`e34df36`](https://github.com/stdlib-js/stdlib/commit/e34df36ed3c94c53e1bb5ca195d4e56a4f3e957d) - **fix:** ensure correct stride delta calculation for column-major 2d arrays [(#17724)](https://github.com/stdlib-js/stdlib/pull/17724) _(by Madhav Sai)_
 -   [`f7d5432`](https://github.com/stdlib-js/stdlib/commit/f7d54320b431fc6b174a67d88e531cf7412c71eb) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/count-if` [(#17679)](https://github.com/stdlib-js/stdlib/pull/17679) _(by Philipp Burckhardt)_
 -   [`800f0d4`](https://github.com/stdlib-js/stdlib/commit/800f0d456c35ce15f43248ab046da99905c0df2c) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/count-falsy` [(#17678)](https://github.com/stdlib-js/stdlib/pull/17678) _(by Philipp Burckhardt)_
