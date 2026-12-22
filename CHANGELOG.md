@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-20)
+## Unreleased (2026-12-22)
 
 <section class="features">
 
@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`8412216`](https://github.com/stdlib-js/stdlib/commit/841221620bc7d6fef156ee48cc38343ad2592849) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/fill` [(#17771)](https://github.com/stdlib-js/stdlib/pull/17771) _(by Philipp Burckhardt)_
 -   [`0153054`](https://github.com/stdlib-js/stdlib/commit/0153054dcc623cec0d88e6086e92f99ccbfbd2d9) - **fix:** use correct loop bounds in 4d kernels [(#17730)](https://github.com/stdlib-js/stdlib/pull/17730) _(by Madhav Sai)_
 -   [`e34df36`](https://github.com/stdlib-js/stdlib/commit/e34df36ed3c94c53e1bb5ca195d4e56a4f3e957d) - **fix:** ensure correct stride delta calculation for column-major 2d arrays [(#17724)](https://github.com/stdlib-js/stdlib/pull/17724) _(by Madhav Sai)_
 -   [`f7d5432`](https://github.com/stdlib-js/stdlib/commit/f7d54320b431fc6b174a67d88e531cf7412c71eb) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/count-if` [(#17679)](https://github.com/stdlib-js/stdlib/pull/17679) _(by Philipp Burckhardt)_
