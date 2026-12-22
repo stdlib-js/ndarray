@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`25ed583`](https://github.com/stdlib-js/stdlib/commit/25ed58354501fd6167b0ff425a200a20a0a09b48) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-strided1d-dispatch-factory` [(#17782)](https://github.com/stdlib-js/stdlib/pull/17782) _(by Junaid Momin)_
 -   [`8282954`](https://github.com/stdlib-js/stdlib/commit/8282954f30ebafaf780bee50f92ecd460b9d1e39) - **docs:** improve doctests for ndarray instances in `ndarray/iter/columns` [(#17744)](https://github.com/stdlib-js/stdlib/pull/17744) _(by Ronit Sawaiyan)_
 -   [`d9cbaec`](https://github.com/stdlib-js/stdlib/commit/d9cbaecdc3a08cd0d2062706a8e9e5cd4bcce96e) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/count-truthy` [(#17746)](https://github.com/stdlib-js/stdlib/pull/17746) _(by Philipp Burckhardt)_
 -   [`9003745`](https://github.com/stdlib-js/stdlib/commit/90037459c20e46518b95ba460cfb2e41c553a5b3) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/every` [(#17747)](https://github.com/stdlib-js/stdlib/pull/17747) _(by Philipp Burckhardt)_
@@ -619,7 +620,7 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 30 people contributed to this release. Thank you to the following contributors:
+A total of 31 people contributed to this release. Thank you to the following contributors:
 
 -   Abhist
 -   Aditya Kumar
@@ -631,6 +632,7 @@ A total of 30 people contributed to this release. Thank you to the following con
 -   Deepak Meena
 -   Georgefifth
 -   JoyBoy
+-   Junaid Momin
 -   Kartik
 -   Kaustubh Patange
 -   Madhav Sai
