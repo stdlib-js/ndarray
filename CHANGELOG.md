@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-22)
+## Unreleased (2026-12-23)
 
 <section class="features">
 
@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`5ad57b1`](https://github.com/stdlib-js/stdlib/commit/5ad57b15dd6dc00f5f06fad027a928e50959605f) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/fill-by` [(#17802)](https://github.com/stdlib-js/stdlib/pull/17802) _(by Philipp Burckhardt)_
 -   [`aa24475`](https://github.com/stdlib-js/stdlib/commit/aa24475f9071cba1a7e1c96a3a16480472dd1b5c) - **docs:** improve doctests for ndarray instances in `ndarray/iter/rows` [(#17792)](https://github.com/stdlib-js/stdlib/pull/17792) _(by Ronit Sawaiyan)_
 -   [`25ed583`](https://github.com/stdlib-js/stdlib/commit/25ed58354501fd6167b0ff425a200a20a0a09b48) - **docs:** improve doctests for ndarray instances in `ndarray/base/unary-strided1d-dispatch-factory` [(#17782)](https://github.com/stdlib-js/stdlib/pull/17782) _(by Junaid Momin)_
 -   [`8282954`](https://github.com/stdlib-js/stdlib/commit/8282954f30ebafaf780bee50f92ecd460b9d1e39) - **docs:** improve doctests for ndarray instances in `ndarray/iter/columns` [(#17744)](https://github.com/stdlib-js/stdlib/pull/17744) _(by Ronit Sawaiyan)_
