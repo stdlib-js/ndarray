@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-23)
+## Unreleased (2026-12-28)
 
 <section class="features">
 
@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`52d8d58`](https://github.com/stdlib-js/stdlib/commit/52d8d585c2077800b9cb91008f3a7e6cf5afdb0b) - **docs:** update related packages sections [(#17886)](https://github.com/stdlib-js/stdlib/pull/17886) _(by stdlib-bot)_
 -   [`2daa3dc`](https://github.com/stdlib-js/stdlib/commit/2daa3dccba55475247d358490ee5f629b93a501b) - **docs:** update example [(#17833)](https://github.com/stdlib-js/stdlib/pull/17833) _(by stdlib-bot)_
 -   [`7c03869`](https://github.com/stdlib-js/stdlib/commit/7c038699532db8ba7062229207dc454fc2d9fc91) - **docs:** update examples [(#17834)](https://github.com/stdlib-js/stdlib/pull/17834) _(by stdlib-bot)_
 -   [`5ad57b1`](https://github.com/stdlib-js/stdlib/commit/5ad57b15dd6dc00f5f06fad027a928e50959605f) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/fill-by` [(#17802)](https://github.com/stdlib-js/stdlib/pull/17802) _(by Philipp Burckhardt)_
