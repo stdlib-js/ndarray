@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`04be480`](https://github.com/stdlib-js/stdlib/commit/04be480747bd04b661d7c6c55f505de217d60b70) - **docs:** improve doctests for ndarray instances in `ndarray/to-fancy` [(#17841)](https://github.com/stdlib-js/stdlib/pull/17841) _(by Kanika Sharma, Athan Reines)_
 -   [`5e8c677`](https://github.com/stdlib-js/stdlib/commit/5e8c6778f659cb172189a36042eec6c10a9f2fcc) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/ndarraylike2scalar` [(#17846)](https://github.com/stdlib-js/stdlib/pull/17846) _(by Philipp Burckhardt)_
 -   [`ef36535`](https://github.com/stdlib-js/stdlib/commit/ef365358ceddccc4b1b050a1d6627903a1ea1a56) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/includes` [(#17845)](https://github.com/stdlib-js/stdlib/pull/17845) _(by Philipp Burckhardt)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
@@ -639,7 +640,7 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 32 people contributed to this release. Thank you to the following contributors:
+A total of 33 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Abhist
@@ -653,6 +654,7 @@ A total of 32 people contributed to this release. Thank you to the following con
 -   Georgefifth
 -   JoyBoy
 -   Junaid Momin
+-   Kanika Sharma
 -   Kartik
 -   Kaustubh Patange
 -   Madhav Sai
