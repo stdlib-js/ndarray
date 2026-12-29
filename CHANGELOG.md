@@ -207,6 +207,8 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`ef36535`](https://github.com/stdlib-js/stdlib/commit/ef365358ceddccc4b1b050a1d6627903a1ea1a56) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/includes` [(#17845)](https://github.com/stdlib-js/stdlib/pull/17845) _(by Philipp Burckhardt)_
+-   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`4742917`](https://github.com/stdlib-js/stdlib/commit/4742917194a45bdba1e3fc7b1887f10bae1b9539) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/find` [(#17803)](https://github.com/stdlib-js/stdlib/pull/17803) _(by Philipp Burckhardt)_
 -   [`6306792`](https://github.com/stdlib-js/stdlib/commit/6306792b3ac726163481701c7deb92b701fcc69d) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/ndarraylike2scalar` [(#17985)](https://github.com/stdlib-js/stdlib/pull/17985) _(by Deepak Meena, Athan Reines)_
 -   [`3ba3967`](https://github.com/stdlib-js/stdlib/commit/3ba3967c733699a1ae4c1af4fb737f3f592e80d9) - **docs:** update related packages sections [(#17998)](https://github.com/stdlib-js/stdlib/pull/17998) _(by stdlib-bot)_
@@ -636,8 +638,9 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 31 people contributed to this release. Thank you to the following contributors:
+A total of 32 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
 -   Abhist
 -   Aditya Kumar
 -   Anshu Raj Bisoyi
