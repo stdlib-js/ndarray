@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`45a79a6`](https://github.com/stdlib-js/stdlib/commit/45a79a694ecbf279747dc3d587ee90bdd57459b3) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/count-truthy` [(#17987)](https://github.com/stdlib-js/stdlib/pull/17987) _(by Philipp Burckhardt)_
 -   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`ddcfa5f`](https://github.com/stdlib-js/stdlib/commit/ddcfa5f00316fe187b12ef66c659abe6deb8801f) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/concat1d` [(#17965)](https://github.com/stdlib-js/stdlib/pull/17965) _(by Philipp Burckhardt)_
 -   [`8adf03c`](https://github.com/stdlib-js/stdlib/commit/8adf03ccaee4f3059281e86f0c66d0ef5752798d) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/any` [(#17964)](https://github.com/stdlib-js/stdlib/pull/17964) _(by Philipp Burckhardt)_
