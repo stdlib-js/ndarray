@@ -37,7 +37,8 @@ var getOrder = require( './../../order' );
 var getData = require( './../../data-buffer' );
 var shape2strides = require( './../../base/shape2strides' );
 var strides2offset = require( './../../base/strides2offset' );
-var scalar2ndarray = require( './../../from-scalar' );
+var Float64Tensor0D = require( './../../tensor0d/float64' );
+var BooleanTensor0D = require( './../../tensor0d/bool' );
 var ndarray2array = require( './../../to-array' );
 var flattenFromBy = require( './../lib' );
 
@@ -167,8 +168,8 @@ tape( 'the function throws an error if provided a first argument which is not an
 	var i;
 
 	values = [
-		scalar2ndarray( 3.0 ),
-		scalar2ndarray( true )
+		new Float64Tensor0D( 3.0 ),
+		new BooleanTensor0D( true )
 	];
 	for ( i = 0; i < values.length; i++ ) {
 		t.throws( badValue( values[ i ] ), TypeError, 'throws an error when provided ' + values[ i ] );
@@ -187,8 +188,8 @@ tape( 'the function throws an error if provided a first argument which is not an
 	var i;
 
 	values = [
-		scalar2ndarray( 3.0 ),
-		scalar2ndarray( true )
+		new Float64Tensor0D( 3.0 ),
+		new BooleanTensor0D( true )
 	];
 	for ( i = 0; i < values.length; i++ ) {
 		t.throws( badValue( values[ i ] ), TypeError, 'throws an error when provided ' + values[ i ] );
@@ -207,8 +208,8 @@ tape( 'the function throws an error if provided a first argument which is not an
 	var i;
 
 	values = [
-		scalar2ndarray( 3.0 ),
-		scalar2ndarray( true )
+		new Float64Tensor0D( 3.0 ),
+		new BooleanTensor0D( true )
 	];
 	for ( i = 0; i < values.length; i++ ) {
 		t.throws( badValue( values[ i ] ), TypeError, 'throws an error when provided ' + values[ i ] );
@@ -227,8 +228,8 @@ tape( 'the function throws an error if provided a first argument which is not an
 	var i;
 
 	values = [
-		scalar2ndarray( 3.0 ),
-		scalar2ndarray( true )
+		new Float64Tensor0D( 3.0 ),
+		new BooleanTensor0D( true )
 	];
 	for ( i = 0; i < values.length; i++ ) {
 		t.throws( badValue( values[ i ] ), TypeError, 'throws an error when provided ' + values[ i ] );
