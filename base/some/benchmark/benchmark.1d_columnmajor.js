@@ -23,7 +23,7 @@
 var bench = require( '@stdlib/bench' );
 var isBoolean = require( '@stdlib/assert/is-boolean' ).isPrimitive;
 var pow = require( '@stdlib/math/base/special/pow' );
-var scalar2ndarray = require( './../../../from-scalar' );
+var GenericTensor0D = require( './../../../tensor0d/generic' );
 var discreteUniform = require( '@stdlib/random/array/discrete-uniform' );
 var shape2strides = require( './../../../base/shape2strides' );
 var format = require( '@stdlib/string/format' );
@@ -61,8 +61,7 @@ function createBenchmark( len, shape, xtype ) {
 		'offset': 0,
 		'order': order
 	};
-	n = scalar2ndarray( len, {
-		'dtype': 'generic',
+	n = new GenericTensor0D( len, {
 		'order': order
 	});
 	return benchmark;
