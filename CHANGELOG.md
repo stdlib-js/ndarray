@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`cf0d24d`](https://github.com/stdlib-js/stdlib/commit/cf0d24d9243616fc7d12a5b32e0c4fe409a4d319) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary` [(#17912)](https://github.com/stdlib-js/stdlib/pull/17912) _(by Philipp Burckhardt)_
 -   [`04be480`](https://github.com/stdlib-js/stdlib/commit/04be480747bd04b661d7c6c55f505de217d60b70) - **docs:** improve doctests for ndarray instances in `ndarray/to-fancy` [(#17841)](https://github.com/stdlib-js/stdlib/pull/17841) _(by Kanika Sharma, Athan Reines)_
 -   [`5e8c677`](https://github.com/stdlib-js/stdlib/commit/5e8c6778f659cb172189a36042eec6c10a9f2fcc) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/ndarraylike2scalar` [(#17846)](https://github.com/stdlib-js/stdlib/pull/17846) _(by Philipp Burckhardt)_
 -   [`ef36535`](https://github.com/stdlib-js/stdlib/commit/ef365358ceddccc4b1b050a1d6627903a1ea1a56) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/includes` [(#17845)](https://github.com/stdlib-js/stdlib/pull/17845) _(by Philipp Burckhardt)_
