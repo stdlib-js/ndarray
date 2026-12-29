@@ -22,10 +22,10 @@
 
 var tape = require( 'tape' );
 var toAccessorArray = require( '@stdlib/array/base/to-accessor-array' );
+var Complex128 = require( '@stdlib/complex/float64/ctor' );
 var Complex128Array = require( '@stdlib/array/complex128' );
 var oneTo = require( '@stdlib/array/one-to' );
-var Float64Tensor0D = require( './../../../tensor0d/float64' );
-var Complex128Tensor0D = require( './../../../tensor0d/complex128' );
+var scalar2ndarray = require( './../../../from-scalar' );
 var numel = require( './../../../base/numel' );
 var shape2strides = require( './../../../base/shape2strides' );
 var strides2offset = require( './../../../base/strides2offset' );
@@ -60,11 +60,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -89,11 +93,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh ), dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -118,11 +126,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -147,11 +159,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -176,11 +192,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -205,11 +225,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -237,11 +261,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -269,11 +297,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -301,11 +333,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -333,11 +369,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -365,11 +405,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -397,11 +441,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -429,11 +477,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -472,11 +524,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -515,11 +571,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -558,11 +618,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -589,11 +653,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( -99.0, -99.0 );
+	v = scalar2ndarray( new Complex128( -99.0, -99.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -620,11 +688,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( -99.0, -99.0 );
+	v = scalar2ndarray( new Complex128( -99.0, -99.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -651,11 +723,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -682,11 +758,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -716,11 +796,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -750,11 +834,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -784,11 +872,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -818,11 +910,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -852,11 +948,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -886,11 +986,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -920,11 +1024,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -965,11 +1073,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1010,11 +1122,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1055,11 +1171,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1084,11 +1204,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh ), dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1113,11 +1237,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh ), dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1142,11 +1270,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1171,11 +1303,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1203,11 +1339,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1235,11 +1375,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1267,11 +1411,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1299,11 +1447,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1331,11 +1483,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1363,11 +1519,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1395,11 +1555,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1438,11 +1602,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1481,11 +1649,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1524,11 +1696,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1553,11 +1729,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1582,11 +1762,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh ), dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1611,11 +1795,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1640,11 +1828,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1669,11 +1861,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1698,11 +1894,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1730,11 +1930,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1762,11 +1966,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1794,11 +2002,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1826,11 +2038,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1858,11 +2074,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1890,11 +2110,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1933,11 +2157,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -1976,11 +2204,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2019,11 +2251,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2062,11 +2298,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, oneTo( numel( sh )*4, dt ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2093,11 +2333,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( -99.0, -99.0 );
+	v = scalar2ndarray( new Complex128( -99.0, -99.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2124,11 +2368,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( -99.0, -99.0 );
+	v = scalar2ndarray( new Complex128( -99.0, -99.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2155,11 +2403,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2186,11 +2438,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2231,11 +2487,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2276,11 +2536,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2321,11 +2585,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2366,11 +2634,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2411,11 +2683,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2445,11 +2721,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2479,11 +2759,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2513,11 +2797,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2547,11 +2835,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2581,11 +2873,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, new Complex128Array( xbuf ), sh, st, o, ord );
 
-	v = new Complex128Tensor0D( 3.0, 4.0 );
+	v = scalar2ndarray( new Complex128( 3.0, 4.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 5.0, 6.0 );
+	v = scalar2ndarray( new Complex128( 5.0, 6.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2610,11 +2906,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh ), dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2639,11 +2939,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh ), dt ) ), sh, st, o, ord );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2668,11 +2972,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2697,11 +3005,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2729,11 +3041,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2761,11 +3077,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2793,11 +3113,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2825,11 +3149,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2857,11 +3185,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2900,11 +3232,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2943,11 +3279,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -2986,11 +3326,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -3029,11 +3373,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -3072,11 +3420,15 @@ tape( 'the function tests whether a 10-dimensional ndarray contains a specified 
 
 	x = ndarray( dt, toAccessorArray( oneTo( numel( sh )*4, dt ) ), sh, st, o, ord ); // eslint-disable-line max-len
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 3.0 );
+	v = scalar2ndarray( 3.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 

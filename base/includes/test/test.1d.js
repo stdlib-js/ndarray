@@ -23,12 +23,11 @@
 var tape = require( 'tape' );
 var Float64Array = require( '@stdlib/array/float64' );
 var toAccessorArray = require( '@stdlib/array/base/to-accessor-array' );
+var Complex128 = require( '@stdlib/complex/float64/ctor' );
 var Complex128Array = require( '@stdlib/array/complex128' );
 var BooleanArray = require( '@stdlib/array/bool' );
 var oneTo = require( '@stdlib/array/one-to' );
-var Float64Tensor0D = require( './../../../tensor0d/float64' );
-var Complex128Tensor0D = require( './../../../tensor0d/complex128' );
-var BooleanTensor0D = require( './../../../tensor0d/bool' );
+var scalar2ndarray = require( './../../../from-scalar' );
 var ndarray = require( './../../../ctor' );
 var includes = require( './../lib' );
 
@@ -48,11 +47,15 @@ tape( 'the function tests whether a 1-dimensional ndarray contains a specified v
 
 	x = ndarray( 'float64', oneTo( 8, 'float64' ), [ 4 ], [ 2 ], 1, 'row-major' );
 
-	v = new Float64Tensor0D( -99.0 );
+	v = scalar2ndarray( -99.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Float64Tensor0D( 4.0 );
+	v = scalar2ndarray( 4.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -86,11 +89,15 @@ tape( 'the function tests whether a 1-dimensional ndarray contains a specified v
 	xbuf = oneTo( 12, 'float64' );
 	x = ndarray( 'complex128', new Complex128Array( xbuf ), [ 4 ], [ 1 ], 1, 'row-major' );
 
-	v = new Complex128Tensor0D( -1.0, -2.0 );
+	v = scalar2ndarray( new Complex128( -1.0, -2.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new Complex128Tensor0D( 9.0, 10.0 );
+	v = scalar2ndarray( new Complex128( 9.0, 10.0 ), {
+		'dtype': 'complex128'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
@@ -104,31 +111,43 @@ tape( 'the function tests whether a 1-dimensional ndarray contains a specified v
 
 	x = ndarray( 'bool', new BooleanArray( [ true, false, false, false ] ), [ 4 ], [ 1 ], 0, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
 	x = ndarray( 'bool', new BooleanArray( [ false, false, false, false ] ), [ 4 ], [ 1 ], 0, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
 	x = ndarray( 'bool', new BooleanArray( [ true, true, true, true ] ), [ 4 ], [ 1 ], 0, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
@@ -142,31 +161,43 @@ tape( 'the function tests whether a 1-dimensional ndarray contains a specified v
 
 	x = ndarray( 'bool', new BooleanArray( [ false, true, false, false, false, false, false, false ] ), [ 4 ], [ -2 ], 7, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
 	x = ndarray( 'bool', new BooleanArray( [ true, false, true, false, true, false, true, false ] ), [ 4 ], [ -2 ], 7, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
 	x = ndarray( 'bool', new BooleanArray( [ false, true, false, true, false, true, false, true ] ), [ 4 ], [ -2 ], 7, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
@@ -180,31 +211,43 @@ tape( 'the function tests whether a 1-dimensional ndarray contains a specified v
 
 	x = ndarray( 'bool', new BooleanArray( [ false, false, false, false, false, false, false, true ] ), [ 4 ], [ 2 ], 1, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
 	x = ndarray( 'bool', new BooleanArray( [ true, false, true, false, true, false, true, false ] ), [ 4 ], [ 2 ], 1, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
 	x = ndarray( 'bool', new BooleanArray( [ false, true, false, true, false, true, false, true ] ), [ 4 ], [ 2 ], 1, 'row-major' );
 
-	v = new BooleanTensor0D( true );
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 

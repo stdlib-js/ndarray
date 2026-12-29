@@ -23,9 +23,8 @@
 var tape = require( 'tape' );
 var Float64Array = require( '@stdlib/array/float64' );
 var toAccessorArray = require( '@stdlib/array/base/to-accessor-array' );
-var Float64Tensor0D = require( './../../../tensor0d/float64' );
-var Complex128Tensor0D = require( './../../../tensor0d/complex128' );
-var BooleanTensor0D = require( './../../../tensor0d/bool' );
+var Complex128 = require( '@stdlib/complex/float64/ctor' );
+var scalar2ndarray = require( './../../../from-scalar' );
 var ndarray = require( './../../../ctor' );
 var includes = require( './../lib' );
 
@@ -43,14 +42,22 @@ tape( 'the function tests whether a 0-dimensional ndarray contains a specified v
 	var x;
 	var v;
 
-	x = new Float64Tensor0D( 0.0 );
-	v = new Float64Tensor0D( 1.0 );
+	x = scalar2ndarray( 0.0, {
+		'dtype': 'float64'
+	});
+	v = scalar2ndarray( 1.0, {
+		'dtype': 'float64'
+	});
 
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	x = new Float64Tensor0D( 1.0 );
-	v = new Float64Tensor0D( 1.0 );
+	x = scalar2ndarray( 1.0, {
+		'dtype': 'float64'
+	});
+	v = scalar2ndarray( 1.0, {
+		'dtype': 'float64'
+	});
 
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
@@ -83,14 +90,22 @@ tape( 'the function tests whether a 0-dimensional ndarray contains a specified v
 	var x;
 	var v;
 
-	x = new Complex128Tensor0D( 0.0, 0.0 );
-	v = new Complex128Tensor0D( 1.0, 2.0 );
+	x = scalar2ndarray( new Complex128( 0.0, 0.0 ), {
+		'dtype': 'complex128'
+	});
+	v = scalar2ndarray( new Complex128( 1.0, 2.0 ), {
+		'dtype': 'complex128'
+	});
 
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	x = new Complex128Tensor0D( 1.0, 2.0 );
-	v = new Complex128Tensor0D( 1.0, 2.0 );
+	x = scalar2ndarray( new Complex128( 1.0, 2.0 ), {
+		'dtype': 'complex128'
+	});
+	v = scalar2ndarray( new Complex128( 1.0, 2.0 ), {
+		'dtype': 'complex128'
+	});
 
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
@@ -103,21 +118,35 @@ tape( 'the function tests whether a 0-dimensional ndarray contains a specified v
 	var x;
 	var v;
 
-	x = new BooleanTensor0D( true );
-	v = new BooleanTensor0D( true );
+	x = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
+
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	x = new BooleanTensor0D( false );
-	v = new BooleanTensor0D( true );
+	x = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
+
+	v = scalar2ndarray( true, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
-	v = new BooleanTensor0D( false );
+	v = scalar2ndarray( false, {
+		'dtype': 'bool'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, true, 'returns expected value' );
 

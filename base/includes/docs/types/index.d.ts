@@ -32,7 +32,7 @@ import { ndarray } from '@stdlib/types/ndarray';
 * @example
 * var Float64Array = require( '@stdlib/array/float64' );
 * var ndarray = require( '@stdlib/ndarray/ctor' );
-* var Float64Tensor0D = require( '@stdlib/ndarray/tensor0d/float64' );
+* var scalar2ndarray = require( '@stdlib/ndarray/from-scalar' );
 *
 * // Create data buffers:
 * var xbuf = new Float64Array( [ 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0 ] );
@@ -50,7 +50,9 @@ import { ndarray } from '@stdlib/types/ndarray';
 * var x = ndarray( 'float64', xbuf, shape, sx, ox, 'row-major' );
 *
 * // Create a zero-dimensional ndarray containing a search element:
-* var v = new Float64Tensor0D( 6.0 );
+* var v = scalar2ndarray( 6.0, {
+*     'dtype': 'float64'
+* });
 *
 * // Perform reduction:
 * var out = includes( [ x, v ] );

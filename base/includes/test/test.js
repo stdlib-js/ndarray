@@ -22,7 +22,7 @@
 
 var tape = require( 'tape' );
 var oneTo = require( '@stdlib/array/one-to' );
-var Float64Tensor0D = require( './../../../tensor0d/float64' );
+var scalar2ndarray = require( './../../../from-scalar' );
 var ndarray = require( './../../../ctor' );
 var includes = require( './../lib' );
 
@@ -42,7 +42,9 @@ tape( 'the function returns `false` if the input is an empty ndarray', function 
 
 	x = ndarray( 'float64', oneTo( 8, 'float64' ), [ 0 ], [ 1 ], 0, 'row-major' );
 
-	v = new Float64Tensor0D( 1.0 );
+	v = scalar2ndarray( 1.0, {
+		'dtype': 'float64'
+	});
 	actual = includes( [ x, v ] );
 	t.strictEqual( actual, false, 'returns expected value' );
 
