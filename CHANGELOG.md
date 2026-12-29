@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`912cd92`](https://github.com/stdlib-js/stdlib/commit/912cd92b9cceb663b294f3536af3c55c9d84eb84) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/slice-assign` [(#17927)](https://github.com/stdlib-js/stdlib/pull/17927) _(by Philipp Burckhardt)_
 -   [`807ba56`](https://github.com/stdlib-js/stdlib/commit/807ba568df198a77fd9f6315f6e2963708f7c707) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/some` [(#17926)](https://github.com/stdlib-js/stdlib/pull/17926) _(by Philipp Burckhardt)_
 -   [`b6f4d93`](https://github.com/stdlib-js/stdlib/commit/b6f4d93726dcaec89033f95a5d4e610d3c95fe66) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/flatten-from-by` [(#17975)](https://github.com/stdlib-js/stdlib/pull/17975) _(by Ronit Sawaiyan)_
 -   [`a9bec84`](https://github.com/stdlib-js/stdlib/commit/a9bec8478e9ef0e2bde46e01fe98de1e59496030) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/count-if` [(#17986)](https://github.com/stdlib-js/stdlib/pull/17986) _(by Philipp Burckhardt)_
