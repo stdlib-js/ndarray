@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049)
 -   [`9c9b170`](https://github.com/stdlib-js/stdlib/commit/9c9b1705cb6c6a445c2a013d652999dab5aaedbc) - update `ndarray` TypeScript declarations [(#16652)](https://github.com/stdlib-js/stdlib/pull/16652)
 -   [`65ec04e`](https://github.com/stdlib-js/stdlib/commit/65ec04e4966521d0c1e6027dba83b15c46a683c3) - add `tensor3d` to namespace
 -   [`b97b41a`](https://github.com/stdlib-js/stdlib/commit/b97b41a0b9f08772d2f363b6eb8b602874da1ebe) - add `ndarray/tensor3d` namespace
@@ -207,6 +208,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - **feat:** add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049) _(by harshitazzz)_
 -   [`81df16a`](https://github.com/stdlib-js/stdlib/commit/81df16aa6450beacbe9f8aac9ac0d088201fb661) - **docs:** update examples [(#18044)](https://github.com/stdlib-js/stdlib/pull/18044) _(by stdlib-bot)_
 -   [`6dc1ce7`](https://github.com/stdlib-js/stdlib/commit/6dc1ce799d2665889b814044684cd17ab4dc3139) - **docs:** update example [(#18045)](https://github.com/stdlib-js/stdlib/pull/18045) _(by stdlib-bot)_
 -   [`4c7fb91`](https://github.com/stdlib-js/stdlib/commit/4c7fb9150529d93b9a466d3698c06d2cd745c4b1) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/includes` [(#18027)](https://github.com/stdlib-js/stdlib/pull/18027) _(by Philipp Burckhardt)_
@@ -646,7 +648,7 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 33 people contributed to this release. Thank you to the following contributors:
+A total of 34 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Abhist
@@ -678,6 +680,7 @@ A total of 33 people contributed to this release. Thank you to the following con
 -   Yashvardhan Thanvi
 -   Yug Bhatia
 -   anee3
+-   harshitazzz
 -   naman goyal
 -   navenavelimargam
 -   raus7n
