@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`8213776`](https://github.com/stdlib-js/stdlib/commit/82137761bb1b5eaa4b099f717685fc0234574fe7) - add float16 dtype support to `ndarray/base/ctor` [(#15356)](https://github.com/stdlib-js/stdlib/pull/15356)
 -   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049)
 -   [`9c9b170`](https://github.com/stdlib-js/stdlib/commit/9c9b1705cb6c6a445c2a013d652999dab5aaedbc) - update `ndarray` TypeScript declarations [(#16652)](https://github.com/stdlib-js/stdlib/pull/16652)
 -   [`65ec04e`](https://github.com/stdlib-js/stdlib/commit/65ec04e4966521d0c1e6027dba83b15c46a683c3) - add `tensor3d` to namespace
@@ -208,6 +209,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`8213776`](https://github.com/stdlib-js/stdlib/commit/82137761bb1b5eaa4b099f717685fc0234574fe7) - **feat:** add float16 dtype support to `ndarray/base/ctor` [(#15356)](https://github.com/stdlib-js/stdlib/pull/15356) _(by Divyanshu, Athan Reines)_
 -   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - **feat:** add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049) _(by harshitazzz)_
 -   [`81df16a`](https://github.com/stdlib-js/stdlib/commit/81df16aa6450beacbe9f8aac9ac0d088201fb661) - **docs:** update examples [(#18044)](https://github.com/stdlib-js/stdlib/pull/18044) _(by stdlib-bot)_
 -   [`6dc1ce7`](https://github.com/stdlib-js/stdlib/commit/6dc1ce799d2665889b814044684cd17ab4dc3139) - **docs:** update example [(#18045)](https://github.com/stdlib-js/stdlib/pull/18045) _(by stdlib-bot)_
@@ -648,7 +650,7 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 34 people contributed to this release. Thank you to the following contributors:
+A total of 35 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Abhist
@@ -659,6 +661,7 @@ A total of 34 people contributed to this release. Thank you to the following con
 -   Ashutosh Choubey
 -   Athan Reines
 -   Deepak Meena
+-   Divyanshu
 -   Georgefifth
 -   JoyBoy
 -   Junaid Momin
