@@ -213,6 +213,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`f5e434b`](https://github.com/stdlib-js/stdlib/commit/f5e434be37f905d8ec5867626e4525c1185e580d) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary-strided1d-dispatch-factory` [(#17944)](https://github.com/stdlib-js/stdlib/pull/17944) _(by Philipp Burckhardt)_
 -   [`ba05bcb`](https://github.com/stdlib-js/stdlib/commit/ba05bcbf6e6541618f7369cdba3ce3006cefe60d) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary-strided1d-dispatch` [(#17913)](https://github.com/stdlib-js/stdlib/pull/17913) _(by Philipp Burckhardt)_
 -   [`5d5b540`](https://github.com/stdlib-js/stdlib/commit/5d5b540bdcaed2e30ccf7e4acb363a8f2e3e6b47) - **feat:** add float16 dtype support to `ndarray/slice` [(#15279)](https://github.com/stdlib-js/stdlib/pull/15279) _(by Samarth Kolarkar, Athan Reines)_
 -   [`9acc079`](https://github.com/stdlib-js/stdlib/commit/9acc07999ecc626e7139cd064b92c4f126349d63) - **feat:** add float16 dtype support to `ndarray/base/broadcast-scalar` [(#15335)](https://github.com/stdlib-js/stdlib/pull/15335) _(by Samarth Kolarkar)_

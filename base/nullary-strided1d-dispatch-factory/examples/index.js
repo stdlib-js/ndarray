@@ -23,7 +23,7 @@ var ssorthp = require( '@stdlib/blas/ext/base/ndarray/ssorthp' );
 var base = require( '@stdlib/blas/ext/base/ndarray/gsorthp' );
 var discreteUniform = require( '@stdlib/random/array/discrete-uniform' );
 var dtypes = require( './../../../dtypes' );
-var scalar2ndarray = require( './../../../from-scalar' );
+var GenericTensor0D = require( './../../../tensor0d/generic' );
 var ndarray2array = require( './../../../to-array' );
 var ndarray = require( './../../../ctor' );
 var factory = require( './../lib' );
@@ -57,9 +57,7 @@ var xbuf = discreteUniform( 25, -10, 10, {
 var x = new ndarray( 'generic', xbuf, [ 5, 5 ], [ 5, 1 ], 0, 'row-major' );
 console.log( ndarray2array( x ) );
 
-var order = scalar2ndarray( 1.0, {
-	'dtype': 'generic'
-});
+var order = new GenericTensor0D( 1.0 );
 
 // Perform operation:
 sorthp( x, order );
