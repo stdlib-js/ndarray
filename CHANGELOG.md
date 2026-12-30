@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-29)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
@@ -207,6 +207,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`55fedb1`](https://github.com/stdlib-js/stdlib/commit/55fedb15293e495628902a8ffba16c5201f6250a) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/every` [(#18026)](https://github.com/stdlib-js/stdlib/pull/18026) _(by Philipp Burckhardt)_
 -   [`5dbfff3`](https://github.com/stdlib-js/stdlib/commit/5dbfff3ff9ce3e591df200b05db08d3a3d0e7e31) - **chore:** clean-up [(#18019)](https://github.com/stdlib-js/stdlib/pull/18019) _(by Philipp Burckhardt)_
 -   [`cf0d24d`](https://github.com/stdlib-js/stdlib/commit/cf0d24d9243616fc7d12a5b32e0c4fe409a4d319) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary` [(#17912)](https://github.com/stdlib-js/stdlib/pull/17912) _(by Philipp Burckhardt)_
 -   [`04be480`](https://github.com/stdlib-js/stdlib/commit/04be480747bd04b661d7c6c55f505de217d60b70) - **docs:** improve doctests for ndarray instances in `ndarray/to-fancy` [(#17841)](https://github.com/stdlib-js/stdlib/pull/17841) _(by Kanika Sharma, Athan Reines)_
