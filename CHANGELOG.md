@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`5d5b540`](https://github.com/stdlib-js/stdlib/commit/5d5b540bdcaed2e30ccf7e4acb363a8f2e3e6b47) - add float16 dtype support to `ndarray/slice` [(#15279)](https://github.com/stdlib-js/stdlib/pull/15279)
 -   [`9acc079`](https://github.com/stdlib-js/stdlib/commit/9acc07999ecc626e7139cd064b92c4f126349d63) - add float16 dtype support to `ndarray/base/broadcast-scalar` [(#15335)](https://github.com/stdlib-js/stdlib/pull/15335)
 -   [`115c788`](https://github.com/stdlib-js/stdlib/commit/115c788f83944eaeb0485f73f16113fcb31b4496) - add float16 dtype support to `ndarray/base/data-buffer` [(#15336)](https://github.com/stdlib-js/stdlib/pull/15336)
 -   [`17ec4f6`](https://github.com/stdlib-js/stdlib/commit/17ec4f6d54038c780e4ea2d26d9c0034e176657c) - add float16 dtype support to `ndarray/from-scalar` [(#15243)](https://github.com/stdlib-js/stdlib/pull/15243)
@@ -212,6 +213,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`5d5b540`](https://github.com/stdlib-js/stdlib/commit/5d5b540bdcaed2e30ccf7e4acb363a8f2e3e6b47) - **feat:** add float16 dtype support to `ndarray/slice` [(#15279)](https://github.com/stdlib-js/stdlib/pull/15279) _(by Samarth Kolarkar, Athan Reines)_
 -   [`9acc079`](https://github.com/stdlib-js/stdlib/commit/9acc07999ecc626e7139cd064b92c4f126349d63) - **feat:** add float16 dtype support to `ndarray/base/broadcast-scalar` [(#15335)](https://github.com/stdlib-js/stdlib/pull/15335) _(by Samarth Kolarkar)_
 -   [`115c788`](https://github.com/stdlib-js/stdlib/commit/115c788f83944eaeb0485f73f16113fcb31b4496) - **feat:** add float16 dtype support to `ndarray/base/data-buffer` [(#15336)](https://github.com/stdlib-js/stdlib/pull/15336) _(by Samarth Kolarkar)_
 -   [`17ec4f6`](https://github.com/stdlib-js/stdlib/commit/17ec4f6d54038c780e4ea2d26d9c0034e176657c) - **feat:** add float16 dtype support to `ndarray/from-scalar` [(#15243)](https://github.com/stdlib-js/stdlib/pull/15243) _(by Samarth Kolarkar)_
