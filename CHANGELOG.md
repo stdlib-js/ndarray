@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`17ec4f6`](https://github.com/stdlib-js/stdlib/commit/17ec4f6d54038c780e4ea2d26d9c0034e176657c) - add float16 dtype support to `ndarray/from-scalar` [(#15243)](https://github.com/stdlib-js/stdlib/pull/15243)
 -   [`8213776`](https://github.com/stdlib-js/stdlib/commit/82137761bb1b5eaa4b099f717685fc0234574fe7) - add float16 dtype support to `ndarray/base/ctor` [(#15356)](https://github.com/stdlib-js/stdlib/pull/15356)
 -   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049)
 -   [`9c9b170`](https://github.com/stdlib-js/stdlib/commit/9c9b1705cb6c6a445c2a013d652999dab5aaedbc) - update `ndarray` TypeScript declarations [(#16652)](https://github.com/stdlib-js/stdlib/pull/16652)
@@ -209,6 +210,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`17ec4f6`](https://github.com/stdlib-js/stdlib/commit/17ec4f6d54038c780e4ea2d26d9c0034e176657c) - **feat:** add float16 dtype support to `ndarray/from-scalar` [(#15243)](https://github.com/stdlib-js/stdlib/pull/15243) _(by Samarth Kolarkar)_
 -   [`8213776`](https://github.com/stdlib-js/stdlib/commit/82137761bb1b5eaa4b099f717685fc0234574fe7) - **feat:** add float16 dtype support to `ndarray/base/ctor` [(#15356)](https://github.com/stdlib-js/stdlib/pull/15356) _(by Divyanshu, Athan Reines)_
 -   [`24f9458`](https://github.com/stdlib-js/stdlib/commit/24f945878e0069f0ebdec7d2fbb89eab074bf06c) - **feat:** add `float16` dtype support [(#18049)](https://github.com/stdlib-js/stdlib/pull/18049) _(by harshitazzz)_
 -   [`81df16a`](https://github.com/stdlib-js/stdlib/commit/81df16aa6450beacbe9f8aac9ac0d088201fb661) - **docs:** update examples [(#18044)](https://github.com/stdlib-js/stdlib/pull/18044) _(by stdlib-bot)_
