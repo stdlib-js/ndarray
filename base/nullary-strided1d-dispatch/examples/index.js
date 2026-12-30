@@ -24,7 +24,7 @@ var base = require( '@stdlib/blas/ext/base/ndarray/gsorthp' );
 var discreteUniform = require( '@stdlib/random/array/discrete-uniform' );
 var dtypes = require( './../../../dtypes' );
 var ndarray2array = require( './../../../to-array' );
-var scalar2ndarray = require( './../../../from-scalar' );
+var GenericTensor0D = require( './../../../tensor0d/generic' );
 var ndarray = require( './../../../ctor' );
 var NullaryStrided1dDispatch = require( './../lib' );
 
@@ -58,9 +58,7 @@ var x = new ndarray( 'float64', xbuf, [ 5, 5 ], [ 5, 1 ], 0, 'row-major' );
 console.log( ndarray2array( x ) );
 
 // Specify the sort order:
-var order = scalar2ndarray( 1.0, {
-	'dtype': 'generic'
-});
+var order = new GenericTensor0D( 1.0 );
 
 // Perform operation:
 sorthp.assign( x, order, {
