@@ -214,6 +214,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`c5df42e`](https://github.com/stdlib-js/stdlib/commit/c5df42e4e801a094799a9938468d35e280f39463) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/find-last` [(#18065)](https://github.com/stdlib-js/stdlib/pull/18065) _(by Philipp Burckhardt, Athan Reines)_
 -   [`861adca`](https://github.com/stdlib-js/stdlib/commit/861adca398b8ce1b6e52b1c553d27f3168513c7f) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/find` [(#18064)](https://github.com/stdlib-js/stdlib/pull/18064) _(by Philipp Burckhardt, Athan Reines)_
 -   [`10ac213`](https://github.com/stdlib-js/stdlib/commit/10ac21391d05cc121dbb0d1009650a6f75302f43) - **fix:** correctly increment index offsets [(#18066)](https://github.com/stdlib-js/stdlib/pull/18066) _(by Uday Gund, Athan Reines)_
 -   [`6e9e9cf`](https://github.com/stdlib-js/stdlib/commit/6e9e9cf9530ea0bb5e0a62e50bc655ad26bb186c) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/map` [(#18079)](https://github.com/stdlib-js/stdlib/pull/18079) _(by Meet Ramjiyani)_
