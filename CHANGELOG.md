@@ -213,6 +213,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`6e9e9cf`](https://github.com/stdlib-js/stdlib/commit/6e9e9cf9530ea0bb5e0a62e50bc655ad26bb186c) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/map` [(#18079)](https://github.com/stdlib-js/stdlib/pull/18079) _(by Meet Ramjiyani)_
 -   [`943c6d3`](https://github.com/stdlib-js/stdlib/commit/943c6d3b40a0ad9b52dd282a59b695612f24e26f) - **docs:** update examples [(#18095)](https://github.com/stdlib-js/stdlib/pull/18095) _(by stdlib-bot)_
 -   [`f5e434b`](https://github.com/stdlib-js/stdlib/commit/f5e434be37f905d8ec5867626e4525c1185e580d) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary-strided1d-dispatch-factory` [(#17944)](https://github.com/stdlib-js/stdlib/pull/17944) _(by Philipp Burckhardt)_
 -   [`ba05bcb`](https://github.com/stdlib-js/stdlib/commit/ba05bcbf6e6541618f7369cdba3ce3006cefe60d) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/base/nullary-strided1d-dispatch` [(#17913)](https://github.com/stdlib-js/stdlib/pull/17913) _(by Philipp Burckhardt)_
@@ -661,7 +662,7 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 35 people contributed to this release. Thank you to the following contributors:
+A total of 36 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Abhist
@@ -680,6 +681,7 @@ A total of 35 people contributed to this release. Thank you to the following con
 -   Kartik
 -   Kaustubh Patange
 -   Madhav Sai
+-   Meet Ramjiyani
 -   Muhammad Haris
 -   Mustansir-06
 -   Philipp Burckhardt
