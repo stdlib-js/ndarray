@@ -3459,7 +3459,7 @@ interface Namespace {
 	* @example
 	* var base = require( '@stdlib/blas/ext/base/ndarray/gsorthp' );
 	* var dtypes = require( './../../../dtypes' );
-	* var scalar2ndarray = require( './../../../from-scalar' );
+	* var GenericTensor0D = require( './../../../tensor0d/generic' );
 	* var ndarray2array = require( './../../../to-array' );
 	* var ndarray = require( './../../../base/ctor' );
 	*
@@ -3474,9 +3474,7 @@ interface Namespace {
 	* var xbuf = [ -1.0, 2.0, -3.0 ];
 	* var x = new ndarray( 'generic', xbuf, [ xbuf.length ], [ 1 ], 0, 'row-major' );
 	*
-	* var order = scalar2ndarray( 1.0, {
-	*      'dtype': 'generic'
-	* });
+	* var order = new GenericTensor0D( 1.0 );
 	*
 	* var out = sorthp.assign( x, order );
 	* // returns <ndarray>
@@ -3501,7 +3499,7 @@ interface Namespace {
 	* @example
 	* var base = require( '@stdlib/blas/ext/base/ndarray/gsorthp' );
 	* var dtypes = require( './../../../dtypes' );
-	* var scalar2ndarray = require( './../../../from-scalar' );
+	* var GenericTensor0D = require( './../../../tensor0d/generic' );
 	* var ndarray = require( './../../../base/ctor' );
 	*
 	* var idt = dtypes( 'real_and_generic' );
@@ -3515,9 +3513,7 @@ interface Namespace {
 	* var xbuf = [ -1.0, 2.0, -3.0 ];
 	* var x = new ndarray( 'generic', xbuf, [ xbuf.length ], [ 1 ], 0, 'row-major' );
 	*
-	* var order = scalar2ndarray( 1.0, {
-	*      'dtype': 'generic'
-	* });
+	* var order = new GenericTensor0D( 1.0 );
 	*
 	* var out = sorthp( x, order );
 	* // returns <ndarray>[ -3.0, -1.0, 2.0 ]
