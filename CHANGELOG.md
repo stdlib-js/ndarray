@@ -215,7 +215,6 @@ A total of 11 issues were closed in this release:
 
 <details>
 
--   [`c5ba83e`](https://github.com/stdlib-js/stdlib/commit/c5ba83e4fef2e16738d1f5b5121dc43f14bcd1af) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/to-flippedlr` [(#18153)](https://github.com/stdlib-js/stdlib/pull/18153) _(by Philipp Burckhardt)_
 -   [`3127ac8`](https://github.com/stdlib-js/stdlib/commit/3127ac8ffccbe11c75d35619cb46b72ce3174072) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/rot180` [(#18108)](https://github.com/stdlib-js/stdlib/pull/18108) _(by Philipp Burckhardt)_
 -   [`d33b247`](https://github.com/stdlib-js/stdlib/commit/d33b24743249a9543ec7adae57f1a4a342eca649) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/flatten-from` [(#18107)](https://github.com/stdlib-js/stdlib/pull/18107) _(by Philipp Burckhardt)_
 -   [`9c2a9b2`](https://github.com/stdlib-js/stdlib/commit/9c2a9b2225154b4b93928d42c6c73fba4e107163) - **fix:** support empty ndarrays in `ndarray/base/rot90` and `ndarray/base/rotr90` [(#18163)](https://github.com/stdlib-js/stdlib/pull/18163) _(by Uday Gund, Athan Reines)_

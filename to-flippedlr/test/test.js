@@ -24,7 +24,7 @@ var tape = require( 'tape' );
 var isEqualDataType = require( './../../base/assert/is-equal-data-type' );
 var isndarrayLike = require( '@stdlib/assert/is-ndarray-like' );
 var zeroTo = require( '@stdlib/array/zero-to' );
-var Float64Tensor0D = require( './../../tensor0d/float64' );
+var scalar2ndarray = require( './../../from-scalar' );
 var getShape = require( './../../shape' );
 var getData = require( './../../data-buffer' );
 var getDType = require( './../../dtype' );
@@ -74,7 +74,10 @@ tape( 'the function returns a new zero-dimensional ndarray if provided a zero-di
 	var actual;
 	var x;
 
-	x = new Float64Tensor0D( 10.0 );
+	x = scalar2ndarray( 10.0, {
+		'dtype': 'float64',
+		'order': 'row-major'
+	});
 
 	actual = toFlippedlr( x );
 
