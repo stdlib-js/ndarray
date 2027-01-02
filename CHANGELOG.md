@@ -215,6 +215,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`e8f6e1c`](https://github.com/stdlib-js/stdlib/commit/e8f6e1c7cea96dbe8339a81073b06193dcc3feeb) - **test:** rename variables _(by Athan Reines)_
 -   [`13a8d43`](https://github.com/stdlib-js/stdlib/commit/13a8d43f3740e89d7909f1e4eb15fb5e94f6220c) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/some-by` [(#18152)](https://github.com/stdlib-js/stdlib/pull/18152) _(by Philipp Burckhardt)_
 -   [`c5ba83e`](https://github.com/stdlib-js/stdlib/commit/c5ba83e4fef2e16738d1f5b5121dc43f14bcd1af) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/to-flippedlr` [(#18153)](https://github.com/stdlib-js/stdlib/pull/18153) _(by Philipp Burckhardt)_
 -   [`3127ac8`](https://github.com/stdlib-js/stdlib/commit/3127ac8ffccbe11c75d35619cb46b72ce3174072) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/rot180` [(#18108)](https://github.com/stdlib-js/stdlib/pull/18108) _(by Philipp Burckhardt)_
