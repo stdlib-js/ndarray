@@ -215,6 +215,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`d33b247`](https://github.com/stdlib-js/stdlib/commit/d33b24743249a9543ec7adae57f1a4a342eca649) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/flatten-from` [(#18107)](https://github.com/stdlib-js/stdlib/pull/18107) _(by Philipp Burckhardt)_
 -   [`9c2a9b2`](https://github.com/stdlib-js/stdlib/commit/9c2a9b2225154b4b93928d42c6c73fba4e107163) - **fix:** support empty ndarrays in `ndarray/base/rot90` and `ndarray/base/rotr90` [(#18163)](https://github.com/stdlib-js/stdlib/pull/18163) _(by Uday Gund, Athan Reines)_
 -   [`56c72a9`](https://github.com/stdlib-js/stdlib/commit/56c72a97f7bc4f1ea7156c1e4e739a9aa18f992a) - **docs:** improve doctests for ndarray instances in `ndarray/broadcast-array` [(#18166)](https://github.com/stdlib-js/stdlib/pull/18166) _(by Adarsh Mishra, Athan Reines)_
 -   [`c5df42e`](https://github.com/stdlib-js/stdlib/commit/c5df42e4e801a094799a9938468d35e280f39463) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/find-last` [(#18065)](https://github.com/stdlib-js/stdlib/pull/18065) _(by Philipp Burckhardt, Athan Reines)_
