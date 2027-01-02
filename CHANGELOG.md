@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-31)
+## Unreleased (2027-01-02)
 
 <section class="features">
 
@@ -214,6 +214,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`56c72a9`](https://github.com/stdlib-js/stdlib/commit/56c72a97f7bc4f1ea7156c1e4e739a9aa18f992a) - **docs:** improve doctests for ndarray instances in `ndarray/broadcast-array` [(#18166)](https://github.com/stdlib-js/stdlib/pull/18166) _(by Adarsh Mishra, Athan Reines)_
 -   [`c5df42e`](https://github.com/stdlib-js/stdlib/commit/c5df42e4e801a094799a9938468d35e280f39463) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/find-last` [(#18065)](https://github.com/stdlib-js/stdlib/pull/18065) _(by Philipp Burckhardt, Athan Reines)_
 -   [`861adca`](https://github.com/stdlib-js/stdlib/commit/861adca398b8ce1b6e52b1c553d27f3168513c7f) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/find` [(#18064)](https://github.com/stdlib-js/stdlib/pull/18064) _(by Philipp Burckhardt, Athan Reines)_
 -   [`10ac213`](https://github.com/stdlib-js/stdlib/commit/10ac21391d05cc121dbb0d1009650a6f75302f43) - **fix:** correctly increment index offsets [(#18066)](https://github.com/stdlib-js/stdlib/pull/18066) _(by Uday Gund, Athan Reines)_
@@ -666,10 +667,11 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 37 people contributed to this release. Thank you to the following contributors:
+A total of 38 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Abhist
+-   Adarsh Mishra
 -   Aditya Kumar
 -   Anshu Raj Bisoyi
 -   Aryan Sachin
