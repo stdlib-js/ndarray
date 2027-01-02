@@ -167,6 +167,7 @@
 
 ### Bug Fixes
 
+-   [`9c2a9b2`](https://github.com/stdlib-js/stdlib/commit/9c2a9b2225154b4b93928d42c6c73fba4e107163) - support empty ndarrays in `ndarray/base/rot90` and `ndarray/base/rotr90` [(#18163)](https://github.com/stdlib-js/stdlib/pull/18163)
 -   [`10ac213`](https://github.com/stdlib-js/stdlib/commit/10ac21391d05cc121dbb0d1009650a6f75302f43) - correctly increment index offsets [(#18066)](https://github.com/stdlib-js/stdlib/pull/18066)
 -   [`0153054`](https://github.com/stdlib-js/stdlib/commit/0153054dcc623cec0d88e6086e92f99ccbfbd2d9) - use correct loop bounds in 4d kernels [(#17730)](https://github.com/stdlib-js/stdlib/pull/17730)
 -   [`e34df36`](https://github.com/stdlib-js/stdlib/commit/e34df36ed3c94c53e1bb5ca195d4e56a4f3e957d) - ensure correct stride delta calculation for column-major 2d arrays [(#17724)](https://github.com/stdlib-js/stdlib/pull/17724)
@@ -214,6 +215,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`9c2a9b2`](https://github.com/stdlib-js/stdlib/commit/9c2a9b2225154b4b93928d42c6c73fba4e107163) - **fix:** support empty ndarrays in `ndarray/base/rot90` and `ndarray/base/rotr90` [(#18163)](https://github.com/stdlib-js/stdlib/pull/18163) _(by Uday Gund, Athan Reines)_
 -   [`56c72a9`](https://github.com/stdlib-js/stdlib/commit/56c72a97f7bc4f1ea7156c1e4e739a9aa18f992a) - **docs:** improve doctests for ndarray instances in `ndarray/broadcast-array` [(#18166)](https://github.com/stdlib-js/stdlib/pull/18166) _(by Adarsh Mishra, Athan Reines)_
 -   [`c5df42e`](https://github.com/stdlib-js/stdlib/commit/c5df42e4e801a094799a9938468d35e280f39463) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/find-last` [(#18065)](https://github.com/stdlib-js/stdlib/pull/18065) _(by Philipp Burckhardt, Athan Reines)_
 -   [`861adca`](https://github.com/stdlib-js/stdlib/commit/861adca398b8ce1b6e52b1c553d27f3168513c7f) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/find` [(#18064)](https://github.com/stdlib-js/stdlib/pull/18064) _(by Philipp Burckhardt, Athan Reines)_
