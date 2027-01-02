@@ -36,7 +36,7 @@ var getShape = require( './../../shape' );
 var getOrder = require( './../../order' );
 var getData = require( './../../data-buffer' );
 var shape2strides = require( './../../base/shape2strides' );
-var scalar2ndarray = require( './../../from-scalar' );
+var Float64Tensor0D = require( './../../tensor0d/float64' );
 var strides2offset = require( './../../base/strides2offset' );
 var ndarray2array = require( './../../to-array' );
 var flattenBy = require( './../lib' );
@@ -1268,8 +1268,7 @@ tape( 'the function supports flattening a zero-dimensional input ndarray', funct
 	var y;
 
 	dt = 'float64';
-	x = scalar2ndarray( 3.0, {
-		'dtype': dt,
+	x = new Float64Tensor0D( 3.0, {
 		'order': 'row-major'
 	});
 
@@ -1284,8 +1283,7 @@ tape( 'the function supports flattening a zero-dimensional input ndarray', funct
 	t.strictEqual( getOrder( y ), 'row-major', 'returns expected value' );
 
 	dt = 'float64';
-	x = scalar2ndarray( 3.0, {
-		'dtype': dt,
+	x = new Float64Tensor0D( 3.0, {
 		'order': 'column-major'
 	});
 
@@ -1311,8 +1309,7 @@ tape( 'the function supports flattening a zero-dimensional input ndarray (order=
 	var y;
 
 	dt = 'float64';
-	x = scalar2ndarray( 3.0, {
-		'dtype': dt,
+	x = new Float64Tensor0D( 3.0, {
 		'order': 'row-major'
 	});
 
@@ -1330,8 +1327,7 @@ tape( 'the function supports flattening a zero-dimensional input ndarray (order=
 	t.strictEqual( getOrder( y ), 'row-major', 'returns expected value' );
 
 	dt = 'float64';
-	x = scalar2ndarray( 3.0, {
-		'dtype': dt,
+	x = new Float64Tensor0D( 3.0, {
 		'order': 'column-major'
 	});
 
@@ -1360,8 +1356,7 @@ tape( 'the function supports flattening a zero-dimensional input ndarray (order=
 	var y;
 
 	dt = 'float64';
-	x = scalar2ndarray( 3.0, {
-		'dtype': dt,
+	x = new Float64Tensor0D( 3.0, {
 		'order': 'row-major'
 	});
 
@@ -1379,8 +1374,7 @@ tape( 'the function supports flattening a zero-dimensional input ndarray (order=
 	t.strictEqual( getOrder( y ), 'row-major', 'returns expected value' );
 
 	dt = 'float64';
-	x = scalar2ndarray( 3.0, {
-		'dtype': dt,
+	x = new Float64Tensor0D( 3.0, {
 		'order': 'column-major'
 	});
 

@@ -167,6 +167,7 @@
 
 ### Bug Fixes
 
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135)
 -   [`9c2a9b2`](https://github.com/stdlib-js/stdlib/commit/9c2a9b2225154b4b93928d42c6c73fba4e107163) - support empty ndarrays in `ndarray/base/rot90` and `ndarray/base/rotr90` [(#18163)](https://github.com/stdlib-js/stdlib/pull/18163)
 -   [`10ac213`](https://github.com/stdlib-js/stdlib/commit/10ac21391d05cc121dbb0d1009650a6f75302f43) - correctly increment index offsets [(#18066)](https://github.com/stdlib-js/stdlib/pull/18066)
 -   [`0153054`](https://github.com/stdlib-js/stdlib/commit/0153054dcc623cec0d88e6086e92f99ccbfbd2d9) - use correct loop bounds in 4d kernels [(#17730)](https://github.com/stdlib-js/stdlib/pull/17730)
@@ -215,6 +216,8 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`0123775`](https://github.com/stdlib-js/stdlib/commit/0123775a9ce6aaeff1baba5ae4438ad7395a96f0) - **docs:** use dedicated zero-dimensional tensor constructor in `ndarray/flatten-by` [(#18131)](https://github.com/stdlib-js/stdlib/pull/18131) _(by Ronit Sawaiyan)_
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - **fix:** correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135) _(by Uday Gund)_
 -   [`e8f6e1c`](https://github.com/stdlib-js/stdlib/commit/e8f6e1c7cea96dbe8339a81073b06193dcc3feeb) - **test:** rename variables _(by Athan Reines)_
 -   [`13a8d43`](https://github.com/stdlib-js/stdlib/commit/13a8d43f3740e89d7909f1e4eb15fb5e94f6220c) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/some-by` [(#18152)](https://github.com/stdlib-js/stdlib/pull/18152) _(by Philipp Burckhardt)_
 -   [`c5ba83e`](https://github.com/stdlib-js/stdlib/commit/c5ba83e4fef2e16738d1f5b5121dc43f14bcd1af) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/to-flippedlr` [(#18153)](https://github.com/stdlib-js/stdlib/pull/18153) _(by Philipp Burckhardt)_
